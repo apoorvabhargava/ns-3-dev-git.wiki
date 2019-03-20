@@ -19,10 +19,12 @@
 | Window Scaling                                 | On                                  |
 | FACK (For Linux stack)                         | Off                                 |
 | DSACK (For Linux stack)                        | Off                                 |
+| BQL                                            | Enabled                             |
 | Delay Ack Count                                | 1                                   |
 | Initial Congestion Window                      | 10                                  |
 | Receive Buffer Size (For ns-3 stack)           | 1MB                                 |
 | Send Buffer Size (For ns-3 stack)              | 1MB                                 |
+
 
 **Graphs (Before Alignment of Slow Start and AIMD phase)**
 
