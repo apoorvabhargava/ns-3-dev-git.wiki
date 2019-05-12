@@ -1,6 +1,6 @@
 ## Results for Alignment of ns-3 TCP New Reno with Linux Reno using DCE
 
-**Following toplogy was used for the validation:**
+**Following topology was used for the validation:**
 
 ![](images/dumbbell.png)
 
